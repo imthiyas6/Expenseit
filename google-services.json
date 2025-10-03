@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "521831597360",
+    "project_id": "kakeibodev",
+    "storage_bucket": "kakeibodev.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521831597360:android:79719a74c41d38f85ef4f5",
+        "android_client_info": {
+          "package_name": "com.kakeibo.expenseIt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcAdu2SoTsgKsBgQc_u9f5EH0urotWyUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
